@@ -2,7 +2,7 @@
 
 AI agents can turn a request into a series of steps, using tools and business systems along the way. This can make routine work easier for customers and employees, but it also means an agent may reach sensitive information or trigger actions that affect a customer. In an enterprise, that raises a practical question: **How do we control what an AI agent is allowed to access and what it is allowed to do?**
 
-This article describes the security approach I took while designing the [agentic-ai-telco-support project](../../tech-labs/projects/agentic-ai-telco-support). The project is a proof of concept: it uses synthetic data and simulated services, and does not implement production identity management or enterprise API security. The diagram is a conceptual view of how those controls could fit into a production design:
+This article describes the security approach I took while designing the [agentic-ai-telco-support project](https://github.com/vedesh-dambal/tech-labs/tree/main/projects/agentic-ai-telco-support). The project is a proof of concept: it uses synthetic data and simulated services, and does not implement production identity management or enterprise API security. The diagram is a conceptual view of how those controls could fit into a production design:
 
 ![Conceptual architecture showing agent orchestration and controlled enterprise API access](images/agentic-ai-security-architecture.png)
 

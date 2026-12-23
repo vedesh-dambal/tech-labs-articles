@@ -126,7 +126,7 @@ However, these controls should be treated as additional safeguards.
 
 A prompt that says "do not access another customer's account" is not an authorization control. The API must enforce account-level access regardless of what the prompt says. Similarly, a prompt that says "never issue a refund" is not a substitute for ensuring that the agent identity has no refund permission and that the refund service enforces its own approval rules.
 
-**The security boundary must be enforced by trusted and deterministic application code, IAM, APIs, and backend services—not by the model's willingness to follow instructions.**
+**The security boundary must be enforced by trusted and deterministic application code, IAM, APIs, and backend services. Do not rely on the model to follow instructions or limit itself to the expected ways of carrying out a user's request.**
 
 ## 7. Make agent activity traceable
 

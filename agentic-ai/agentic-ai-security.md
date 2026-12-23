@@ -164,19 +164,6 @@ A simplified execution flow for a customer-support agent could look like this:
 
 The model can help decide *which permitted capability may be useful*. It does not authenticate itself, grant itself access, or override the API's authorization decision.
 
-For a production implementation, I would expect the design to include:
-
-- Registered workload identities for agents and trusted runtimes.
-- Centralized token issuance and lifecycle management.
-- Short-lived, audience-restricted access tokens.
-- Least-privilege scopes and policy-based authorization.
-- Customer- and resource-level authorization in backend services.
-- API gateway controls and service-level enforcement.
-- Explicit delegation rules where an agent acts on behalf of a user.
-- Approval workflows for sensitive or high-impact operations.
-- Audit logging, monitoring, and incident-response procedures.
-- Testing for prompt injection, tool misuse, unauthorized access, and privilege escalation.
-
 The exact implementation will depend on the organisation's IAM platform, API management solution, regulatory requirements, and risk model.
 
 ## Closing thoughts
